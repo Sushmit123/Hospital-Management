@@ -1,0 +1,120 @@
+.schedule-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 20px;
+  background: #fff6e6;
+  color: #ad7a20;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 12px;
+}
+
+.schedule-heading {
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.schedule-heading .section-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 10px;
+  background: #e4f7f3;
+}
+
+.schedule-list {
+  display: grid;
+  padding: 4px 18px 17px;
+}
+
+.schedule-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-top: 1px solid #eff3f5;
+  padding: 14px 1px;
+}
+
+.schedule-medicine-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 11px;
+  background: #f0edfc;
+  color: #7562bd;
+}
+
+.schedule-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.schedule-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.schedule-title strong {
+  color: #405563;
+  font-size: 11px;
+}
+
+.schedule-main p {
+  margin: 4px 0;
+  color: #99a6ad;
+  font-size: 9px;
+}
+
+.schedule-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #72838e;
+  font-size: 10px;
+}
+
+.schedule-remarks {
+  display: block;
+  margin-top: 4px;
+  color: #91a1a9;
+  font-size: 9px;
+}
+
+.schedule-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.schedule-empty {
+  border-top: 1px solid #eff3f5;
+}
+
+.notice-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #dceef4;
+  border-radius: 11px;
+  background: #f0f9f9;
+  color: #66817f;
+  font-size: 10px;
+  line-height: 1.5;
+  padding: 13px 15px;
+}
+
+@media (max-width: 500px) {
+  .schedule-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .schedule-actions {
+    width: 100%;
+    padding-left: 52px;
+  }
+}

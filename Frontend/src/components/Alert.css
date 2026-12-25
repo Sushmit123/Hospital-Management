@@ -1,0 +1,30 @@
+.alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid;
+  border-radius: 9px;
+  font-size: 12px;
+  padding: 11px 14px;
+}
+
+.alert button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 11px;
+  text-decoration: underline;
+}
+
+.alert-error {
+  border-color: #f4cfca;
+  background: #fff5f3;
+  color: #ae4c40;
+}
+
+.alert-success {
+  border-color: #c9ede2;
+  background: #effaf6;
+  color: #167765;
+}

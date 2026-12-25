@@ -1,0 +1,45 @@
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 20px;
+  background: #f0f3f5;
+  color: #70808a;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 5px 9px;
+  text-transform: capitalize;
+}
+
+.status-pill::before {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.status-admitted,
+.status-pending {
+  background: #fff6e7;
+  color: #b98321;
+}
+
+.status-stable,
+.status-active,
+.status-given {
+  background: #e6f7f2;
+  color: #078773;
+}
+
+.status-serious,
+.status-missed {
+  background: #fff0ec;
+  color: #d36a52;
+}
+
+.status-discharged,
+.status-inactive {
+  background: #eef2f5;
+  color: #7d8b94;
+}

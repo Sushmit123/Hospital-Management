@@ -1,0 +1,18 @@
+# Shared rules. Backend/ and Frontend/ have their own .gitignore files.
+
+# Environment variables (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/settings.local.json

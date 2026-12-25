@@ -1,0 +1,137 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  background: #172a3b85;
+  padding: 20px;
+  backdrop-filter: blur(3px);
+}
+
+.modal-card {
+  width: min(100%, 500px);
+  max-height: min(90vh, 840px);
+  overflow-y: auto;
+  border: 1px solid #edf1f4;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 20px 80px #102a3c35;
+}
+
+.modal-card-wide {
+  width: min(100%, 700px);
+}
+
+.modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #edf1f4;
+  background: #fff;
+  padding: 16px 20px;
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #2c4353;
+  font: 700 16px "Manrope", sans-serif;
+}
+
+.modal-form {
+  padding: 19px 20px 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 13px;
+}
+
+.form-grid label,
+.modal-form > label {
+  display: grid;
+  gap: 6px;
+  color: #62737d;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea,
+.modal-form input,
+.modal-form select,
+.modal-form textarea {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid #e2e9ee;
+  border-radius: 7px;
+  background: #fff;
+  color: #344b5a;
+  font-size: 11px;
+  padding: 8px 10px;
+}
+
+.form-grid input::placeholder {
+  color: #abb6bc;
+}
+
+.form-grid textarea {
+  resize: vertical;
+}
+
+.form-span-2 {
+  grid-column: span 2;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 21px;
+  padding-top: 15px;
+  border-top: 1px solid #eef2f4;
+}
+
+.file-drop {
+  min-height: 105px;
+  align-content: center;
+  justify-items: center;
+  border: 1px dashed #c9dce8;
+  border-radius: 9px;
+  background: #f8fbfd;
+  color: #658191 !important;
+}
+
+.file-drop input {
+  max-width: 260px;
+  border: 0;
+  padding: 0;
+}
+
+@media (max-width: 500px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-span-2 {
+    grid-column: auto;
+  }
+
+  .modal-backdrop {
+    align-items: end;
+    padding: 0;
+  }
+
+  .modal-card,
+  .modal-card-wide {
+    width: 100%;
+    max-height: 92vh;
+    border-radius: 16px 16px 0 0;
+  }
+}

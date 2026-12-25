@@ -1,0 +1,16 @@
+.not-found-panel {
+  padding: 27px;
+}
+
+.not-found-panel h1,
+.not-found-panel h2 {
+  margin: 9px 0;
+  color: #283f50;
+  font-family: "Manrope", sans-serif;
+}
+
+.not-found-panel p {
+  margin: 0 0 18px;
+  color: #87969e;
+  font-size: 12px;
+}

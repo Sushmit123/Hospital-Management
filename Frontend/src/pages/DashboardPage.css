@@ -1,0 +1,148 @@
+.wave {
+  display: inline-block;
+  color: #f2b84e;
+  font-size: 19px;
+  transform: translateY(-2px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.patient-panel {
+  min-width: 0;
+}
+
+.tip-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #dceef4;
+  border-radius: 11px;
+  background: #f0f9f9;
+  padding: 13px 15px;
+}
+
+.tip-icon {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 10px;
+  background: #dff5f0;
+  color: #009d8a;
+}
+
+.tip-banner > div {
+  flex: 1;
+}
+
+.tip-banner strong {
+  color: #35615d;
+  font-size: 11px;
+}
+
+.tip-banner p {
+  margin: 3px 0 0;
+  color: #75928e;
+  font-size: 10px;
+}
+
+.tip-banner .text-link {
+  margin-left: auto;
+  color: #009688;
+}
+
+@media (max-width: 1100px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .tip-banner {
+    align-items: flex-start;
+  }
+
+  .tip-banner .text-link {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* Paste at the END of DashboardPage.css */
+
+.app-shell .page-content { padding: 20px 24px 32px; }
+.app-shell .page-stack { gap: 18px; }
+
+/* Compact greeting banner */
+.app-shell .page-stack .welcome-row { align-items: center; padding: 14px 22px; border-radius: 16px; }
+.app-shell .page-stack .welcome-row .page-eyebrow { display: none; }
+.app-shell .page-stack .welcome-row h1 { margin: 0 0 2px; font-size: 22px; line-height: 1.3; }
+.app-shell .page-stack .welcome-row p { font-size: 13px; }
+.app-shell .page-stack .wave { font-size: 15px; }
+
+/* Stat cards: one accent colour each */
+.app-shell .stats-grid > * {
+  --accent: #1565c0;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e1ebf2;
+  border-top: 4px solid var(--accent);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff 45%, color-mix(in srgb, var(--accent) 14%, #fff));
+  box-shadow: 0 14px 28px -22px var(--accent);
+  transition: transform .2s, box-shadow .2s;
+}
+.app-shell .stats-grid > *:nth-child(2) { --accent: #e8735f; }
+.app-shell .stats-grid > *:nth-child(3) { --accent: #009d8a; }
+.app-shell .stats-grid > *:nth-child(4) { --accent: #e0a030; }
+.app-shell .stats-grid > *::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  bottom: -38px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 18px solid var(--accent);
+  opacity: .1;
+  pointer-events: none;
+}
+.app-shell .stats-grid > *:hover { transform: translateY(-3px); box-shadow: 0 20px 32px -20px var(--accent); }
+
+/* Patient table */
+.app-shell .patient-panel { overflow: hidden; border-radius: 18px; box-shadow: 0 18px 36px -28px #104e91; }
+.app-shell .patient-panel .panel-heading { border-left: 4px solid #1565c0; }
+.app-shell .patient-panel h2 { color: #104e91; font-size: 18px; }
+.app-shell .patient-panel thead th { background: #e3f2fd; color: #104e91; }
+.app-shell .patient-panel tbody tr:hover { background: #f3f9fe; }
+.app-shell .patient-panel .empty-illustration { border-radius: 50%; box-shadow: 0 0 0 10px #e3f2fd80; margin-bottom: 8px; }
+
+/* Tip banner */
+.app-shell .tip-banner { padding: 16px 18px; border: 0; border-left: 4px solid #009d8a; border-radius: 16px; background: linear-gradient(90deg, #dff5f0, #e3f2fd); }
+.app-shell .tip-banner strong { font-size: 13px; }
+.app-shell .tip-banner p { font-size: 12px; }
+.app-shell .tip-icon { background: #009d8a; color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell .stats-grid > * { transition: none; }
+}
+@media (max-width: 760px) {
+  .app-shell .page-content { padding: 14px 12px 28px; }
+  .app-shell .page-stack .welcome-row { padding: 12px 16px; }
+  .app-shell .page-stack .welcome-row h1 { font-size: 18px; }
+}

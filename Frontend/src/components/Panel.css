@@ -1,0 +1,47 @@
+.panel {
+  overflow: hidden;
+  border: 1px solid #e7eef3;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 3px 12px #20384904;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 21px 16px;
+}
+
+.panel-heading h2 {
+  margin: 0;
+  color: #2b3f4e;
+  font: 700 14px "Manrope", sans-serif;
+}
+
+.panel-heading p {
+  margin: 5px 0 0;
+  color: #95a1a8;
+  font-size: 11px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.text-link:hover {
+  color: var(--blue-dark);
+}
+
+@media (max-width: 760px) {
+  .panel-heading {
+    padding: 16px 15px 13px;
+  }
+}
